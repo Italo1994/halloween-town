@@ -1,10 +1,16 @@
+/* src/index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+/* O restante dos seus estilos... */
+
 @import "tailwindcss";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --background: #5e0c94;
+  --background: #2e0549;
   --foreground: #fff;
 }
 
