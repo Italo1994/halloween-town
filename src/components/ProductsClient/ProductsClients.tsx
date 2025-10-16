@@ -49,14 +49,15 @@ export default function ProductsClient({isSlide, isTrending, isNormal}: ProductP
       {isSlide ? (
         // 🌀 MODO SLIDE
         <Swiper
-          spaceBetween={30}
-          slidesPerView={2}
+        
+          spaceBetween={10}
+          slidesPerView={1}
           loop
           autoplay
           breakpoints={{
-            440: { slidesPerView: 2 },
-            600: { slidesPerView: 3 },
-            1024: { slidesPerView: 4 },
+            440: { slidesPerView: 1 },
+            600: { slidesPerView: 2 },
+            1024: { slidesPerView: 5 },
           }}
         >
           {products.map((p) => (
@@ -71,11 +72,12 @@ export default function ProductsClient({isSlide, isTrending, isNormal}: ProductP
               />
             </SwiperSlide>
           ))}
+          
         </Swiper>
       ) : (
         // 🧱 MODO NORMAL (sem slide)
         
-        <div className="flex  md:flex lg:flex gap-[5rem] p-6 justify-center items-center">
+        <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-3 gap-[5rem] p-6 justify-center items-center">
           {filteredProducts.map((p) => (
             <Card
               key={p.id}

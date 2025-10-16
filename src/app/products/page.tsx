@@ -1,11 +1,13 @@
 // /app/page.tsx
-import TestClient from "@/ProductsClient/ProductsClients";
+import ProductsClient from "@/ProductsClient/ProductsClients";
 
 export default function Page() {
   return (
-    <main>
+    <main className="bg-[#2e0549] min-h-screen">
       <h1>Página de teste</h1>
-      <TestClient />
+      <div className="w-full">
+        <ProductsClient />
+      </div>
     </main>
   );
 }

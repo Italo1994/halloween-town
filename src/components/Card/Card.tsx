@@ -29,7 +29,7 @@ export function Card({picture, classes, title, subtitle, normal, buttonTitle}: C
                     <div className="w-full flex flex-col justify-center items-center gap-[0.25rem]">
                         <h4 className="">{title}</h4>
                         <p className="text-[#e26d08] font-bold">{subtitle}</p>
-                        <Button title={buttonTitle} classes="bg-[#e26d08] p-[0.5rem] rounded-md font-bold cursor-pointer sm:w-[7rem] md:w-[12rem]" type={{ typeButton: "secundary"}} />
+                        <Button title={buttonTitle} classes="bg-[#e26d08] p-[0.5rem] rounded-md font-bold cursor-pointer w-[12rem] sm:w-[12rem] md:w-[12rem]" type={{ typeButton: "secundary"}} />
                     </div>
                 </div>
                 
